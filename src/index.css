@@ -1,3 +1,8 @@
+@font-face {
+    font-family: 'Gilroy'; /* Name you choose to use in your CSS */
+    src: url('public/fonts/Gilroy-ExtraBold.otf') format('opentype'); /* Path to your font file */
+}
+
 :root {
     font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
     line-height: 1.5;
@@ -41,6 +46,36 @@ body {
     width: 100vw;
     height: 100vh;
     overflow-y: hidden;
-    background: no-repeat  url("public/images/new-year.png");
-    background-size: cover;
+    background-color: #3046E3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
 }
+
+.bg-completed {
+    background: no-repeat center url("public/images/1f497ef7d314e1186f2c0eaf691643f4.gif");
+    background-size: contain;
+    margin-top: -50px;
+}
+
+.text {
+    padding-top: 80px;
+    font-size: 150px;
+    color: white;
+    text-align: center;
+    font-weight: 800;
+    text-shadow: 5px 5px 0 #F74A73, 10px 10px 0 #F7CE52;
+    animation: shadow-dance 2s infinite;
+}
+
+@keyframes shadow-dance {
+    0%, 100% {
+        text-shadow: 5px 5px 0 #F74A73, 10px 10px 0 #F7CE52;
+    }
+    50% {
+        text-shadow: -5px -5px 0 #F7CE52, -10px -10px 0 #F74A73;
+    }
+}
+
+

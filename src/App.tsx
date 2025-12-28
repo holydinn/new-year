@@ -17,7 +17,6 @@ function App() {
           <Timer
             onTick={(timeDelta) => {
               const seconds = timeDelta.timeDelta.total;
-              console.log(seconds);
               if (seconds <= 60 && seconds > 25) {
                 tickAudio.currentTime = 0;
                 tickAudio.play().catch(() => {});

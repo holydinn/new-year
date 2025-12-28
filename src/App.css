@@ -11,9 +11,9 @@
     align-items: center;
     justify-content: center;
     width: 100%;
-    background: no-repeat  url("public/images/bg.png");
+    background: no-repeat url("public/images/bg.png");
     background-size: cover;
     height: 100%;
-
+    overflow-y: hidden;
 }
 

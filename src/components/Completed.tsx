@@ -25,7 +25,7 @@ export function Completed() {
       {stage === "video" ? (
         <video
           ref={videoRef}
-          src="public/images/bigben.mp4"
+          src="public/images/bigben-2.mp4"
           playsInline
           controls={false}
           onEnded={() => {
@@ -38,7 +38,14 @@ export function Completed() {
           }}
         />
       ) : (
-        <audio ref={musicRef} src="/music.mp3" autoPlay loop />
+        <>
+          <div className="text">HAPPY NEW YEAR</div>
+          <img
+            className="bg-completed"
+            src="public/images/1f497ef7d314e1186f2c0eaf691643f4.gif"
+          />
+          <audio ref={musicRef} src="public/images/song.mp3" autoPlay />
+        </>
       )}
     </div>
   );

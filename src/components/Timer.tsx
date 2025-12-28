@@ -6,8 +6,8 @@ import "@leenguyen/react-flip-clock-countdown/dist/index.css";
 export function Timer({ onTick }: { onTick: FlipClockCountdownTimeDeltaFn }) {
   return (
     <FlipClockCountdown
-      // to={new Date("2026-01-01T00:00:00").getTime()}
-      to={new Date("2025-12-28T22:24:00").getTime()}
+      to={new Date("2026-01-01T00:00:00").getTime()}
+      // to={new Date("2025-12-29T00:32:00").getTime()}
       onTick={onTick}
       showLabels={false}
       labels={["days", "hours", "minutes", "seconds"]}
@@ -26,7 +26,7 @@ export function Timer({ onTick }: { onTick: FlipClockCountdownTimeDeltaFn }) {
         backgroundColor: "#701208",
         borderRadius: 16,
       }}
-      separatorStyle={{ color: "#701208" }}
+      separatorStyle={{ color: "#701208", size: 8 }}
       dividerStyle={{ color: "#701208", height: 3 }}
       duration={0.5}
       renderMap={[false, true, true, true]}
